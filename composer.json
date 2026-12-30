@@ -1,0 +1,12 @@
+{
+    "name": "xqtr/figlet-shortcode",
+    "type": "grav-plugin",
+    "require": {
+        "bolk/text-figlet": "^2.8"
+    },
+    "autoload": {
+        "psr-4": {
+            "Grav\\Plugin\\Shortcodes\\": "shortcodes/"
+        }
+    }
+}

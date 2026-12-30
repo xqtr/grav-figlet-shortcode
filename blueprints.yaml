@@ -1,0 +1,25 @@
+name: Figlet Shortcode
+slug: figlet-shortcode
+type: plugin
+version: 1.0.0
+description: Adds a [figlet] shortcode for rendering ASCII art text
+icon: font
+author:
+  name: xqtr
+  email: xqtr@gmx.com
+dependencies:
+  - { name: grav, version: '>=2.0.0' }
+  - { name: shortcode-core }
+form:
+  validation: loose
+  fields:
+    enabled:
+      type: toggle
+      label: PLUGIN_ADMIN.PLUGIN_STATUS
+      highlight: 1
+      default: 1
+      options:
+        1: PLUGIN_ADMIN.ENABLED
+        0: PLUGIN_ADMIN.DISABLED
+      validate:
+        type: bool

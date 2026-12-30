@@ -1,0 +1,72 @@
+{
+    "_readme": [
+        "This file locks the dependencies of your project to a known state",
+        "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
+        "This file is @generated automatically"
+    ],
+    "content-hash": "71cea97fb370e1c93a4b578f4ce241cc",
+    "packages": [
+        {
+            "name": "bolk/text-figlet",
+            "version": "v2.8.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/bolknote/Text_Figlet.git",
+                "reference": "962b967ecda592ad03465890f80c74dba8a1c1e5"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/bolknote/Text_Figlet/zipball/962b967ecda592ad03465890f80c74dba8a1c1e5",
+                "reference": "962b967ecda592ad03465890f80c74dba8a1c1e5",
+                "shasum": ""
+            },
+            "require": {
+                "php": ">=8.1"
+            },
+            "require-dev": {
+                "phpmd/phpmd": "^2.15",
+                "phpstan/phpstan": "^2.1",
+                "phpunit/phpunit": "^10.0",
+                "rector/rector": "^2.3",
+                "vimeo/psalm": "^6.16"
+            },
+            "suggest": {
+                "ext-intl": "Recommended for Unicode normalization (combining characters)",
+                "ext-zip": "Required to load ZIP-compressed fonts",
+                "ext-zlib": "Required to load gzip-compressed fonts (.flf.gz)",
+                "tecnickcom/tc-lib-unicode": "Optional: enables Unicode Bidirectional Algorithm for mixed LTR/RTL text"
+            },
+            "type": "library",
+            "autoload": {
+                "psr-4": {
+                    "Bolk\\TextFiglet\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "MIT"
+            ],
+            "authors": [
+                {
+                    "name": "Evgeny Stepanischev",
+                    "email": "imbolk@gmail.com"
+                }
+            ],
+            "description": "Render text using FIGlet fonts",
+            "support": {
+                "issues": "https://github.com/bolknote/Text_Figlet/issues",
+                "source": "https://github.com/bolknote/Text_Figlet/tree/v2.8.0"
+            },
+            "time": "2026-03-22T10:53:51+00:00"
+        }
+    ],
+    "packages-dev": [],
+    "aliases": [],
+    "minimum-stability": "stable",
+    "stability-flags": {},
+    "prefer-stable": false,
+    "prefer-lowest": false,
+    "platform": {},
+    "platform-dev": {},
+    "plugin-api-version": "2.6.0"
+}
