@@ -7,6 +7,7 @@ icon: font
 author:
   name: xqtr
   email: xqtr@gmx.com
+license: MIT
 dependencies:
   - { name: grav, version: '>=2.0.0' }
   - { name: shortcode-core }
