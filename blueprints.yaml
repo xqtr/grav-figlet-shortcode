@@ -1,5 +1,5 @@
 name: Figlet Shortcode
-slug: figlet-shortcode
+slug: grav-figlet-shortcode
 type: plugin
 version: 1.0.1
 description: Adds a [figlet] shortcode for rendering ASCII art text
