@@ -1,7 +1,7 @@
 name: Figlet Shortcode
 slug: figlet-shortcode
 type: plugin
-version: 1.0.0
+version: 1.0.1
 description: Adds a [figlet] shortcode for rendering ASCII art text
 icon: font
 author:
