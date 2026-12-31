@@ -1,6 +1,6 @@
 <?php return array(
     'root' => array(
-        'name' => 'yourname/figlet-shortcode',
+        'name' => 'yourname/grav-figlet-shortcode',
         'pretty_version' => 'dev-main',
         'version' => 'dev-main',
         'reference' => '2c90d996c7d24bf714c0ca1dd2e3d75567896293',
@@ -19,7 +19,7 @@
             'aliases' => array(),
             'dev_requirement' => false,
         ),
-        'yourname/figlet-shortcode' => array(
+        'yourname/grav-figlet-shortcode' => array(
             'pretty_version' => 'dev-main',
             'version' => 'dev-main',
             'reference' => '2c90d996c7d24bf714c0ca1dd2e3d75567896293',
