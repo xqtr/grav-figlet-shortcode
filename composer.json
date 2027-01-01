@@ -1,5 +1,5 @@
 {
-    "name": "xqtr/grav-figlet-shortcode",
+    "name": "xqtr/figlet-shortcode",
     "type": "grav-plugin",
     "require": {
         "bolk/text-figlet": "^2.8"

@@ -1,5 +1,5 @@
 name: Figlet Shortcode
-slug: grav-figlet-shortcode
+slug: figlet-shortcode
 type: plugin
 version: 1.0.1
 description: Adds a [figlet] shortcode for rendering ASCII art text
@@ -11,6 +11,12 @@ license: MIT
 dependencies:
   - { name: grav, version: '>=2.0.0' }
   - { name: shortcode-core }
+homepage: https://github.com/xqtr/grav-figlet-shortcode
+bugs: https://github.com/xqtr/grav-figlet-shortcode/issues
+keywords: shortcode, figlet, ascii
+compatibility:
+  grav:
+    - '2.0'
 form:
   validation: loose
   fields:
